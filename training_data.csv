@@ -1,0 +1,4 @@
+id,journal_text,ambience_type,duration_min,sleep_hours,energy_level,stress_level,time_of_day,previous_day_mood,face_emotion_hint,reflection_quality,emotional_state,intensity
+1,I feel anxious after the session,forest,30,6.5,2,5,morning,neutral,anxious,3,anxious,4
+2,I feel calm after the session,ocean,25,8.0,4,2,afternoon,calm,calm,4,calm,2
+3,I feel excited after the session,rain,40,7.0,5,3,evening,excited,excited,5,excited,5

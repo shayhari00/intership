@@ -1,0 +1,4 @@
+id,journal_text,ambience_type,duration_min,sleep_hours,energy_level,stress_level,time_of_day,previous_day_mood,face_emotion_hint,reflection_quality,emotional_state,intensity
+1201,I feel sad after the session,mountain,20,5.5,2,4,night,sad,sad,2,sad,3
+1202,I feel neutral after the session,cafe,15,7.2,3,3,morning,neutral,neutral,3,neutral,2
+1203,I feel calm after the session,forest,35,8.5,4,2,afternoon,calm,calm,4,calm,2

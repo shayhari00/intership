@@ -1,0 +1,121 @@
+id,predicted_state,predicted_intensity,confidence,uncertain_flag,what_to_do,when_to_do,supportive_message
+10001,focused,1.1,0.972,0,pause,tomorrow_morning,You seem slightly focused. Let's try a short pause tomorrow morning.
+10002,mixed,4.6,0.284,1,pause,now,"I'm not entirely sure, but you might benefit from a short pause right now."
+10003,focused,3.5,0.436,1,pause,within_15_min,"I'm not entirely sure, but you might benefit from a short pause within the next 15 minutes."
+10004,focused,2.1,0.945,0,pause,tomorrow_morning,You seem slightly focused. Let's try a short pause tomorrow morning.
+10005,calm,3.7,0.741,0,movement,within_15_min,You might be feeling somewhat calm. Consider a movement activity within the next 15 minutes.
+10006,mixed,3.0,0.783,0,pause,later_today,You might be feeling slightly mixed. Consider a short pause later today.
+10007,restless,3.9,0.226,1,pause,within_15_min,"I'm not entirely sure, but you might benefit from a short pause within the next 15 minutes."
+10008,overwhelmed,3.2,0.911,0,pause,within_15_min,You seem somewhat overwhelmed. Let's try a short pause within the next 15 minutes.
+10009,restless,3.7,0.961,0,pause,within_15_min,You seem somewhat restless. Let's try a short pause within the next 15 minutes.
+10010,overwhelmed,2.7,0.969,0,pause,later_today,You seem slightly overwhelmed. Let's try a short pause later today.
+10011,overwhelmed,3.3,0.823,0,pause,later_today,You seem somewhat overwhelmed. Let's try a short pause later today.
+10012,restless,3.1,0.316,1,pause,later_today,"I'm not entirely sure, but you might benefit from a short pause later today."
+10013,mixed,2.9,0.277,1,pause,later_today,"I'm not entirely sure, but you might benefit from a short pause later today."
+10014,focused,3.5,0.878,0,pause,later_today,You seem somewhat focused. Let's try a short pause later today.
+10015,calm,3.6,0.808,0,deep_work,later_today,You seem somewhat calm. Let's try a deep work session later today.
+10016,neutral,5.7,0.653,0,light_planning,within_15_min,You might be feeling very neutral. Consider a light planning within the next 15 minutes.
+10017,mixed,3.8,0.942,0,pause,within_15_min,You seem somewhat mixed. Let's try a short pause within the next 15 minutes.
+10018,mixed,2.1,0.988,0,pause,later_today,You seem slightly mixed. Let's try a short pause later today.
+10019,focused,2.9,0.527,1,pause,later_today,"I'm not entirely sure, but you might benefit from a short pause later today."
+10020,calm,2.6,0.505,1,deep_work,within_15_min,"I'm not entirely sure, but you might benefit from a deep work session within the next 15 minutes."
+10021,overwhelmed,2.6,0.897,0,pause,later_today,You seem slightly overwhelmed. Let's try a short pause later today.
+10022,calm,3.1,0.983,0,deep_work,within_15_min,You seem somewhat calm. Let's try a deep work session within the next 15 minutes.
+10023,neutral,2.2,0.933,0,light_planning,tonight,You seem slightly neutral. Let's try a light planning tonight.
+10024,neutral,2.5,0.899,0,light_planning,within_15_min,You seem slightly neutral. Let's try a light planning within the next 15 minutes.
+10025,calm,3.2,0.202,1,deep_work,within_15_min,"I'm not entirely sure, but you might benefit from a deep work session within the next 15 minutes."
+10026,overwhelmed,2.6,0.823,0,pause,later_today,You seem slightly overwhelmed. Let's try a short pause later today.
+10027,calm,3.2,0.399,1,deep_work,later_today,"I'm not entirely sure, but you might benefit from a deep work session later today."
+10028,neutral,3.6,0.542,1,pause,within_15_min,"I'm not entirely sure, but you might benefit from a short pause within the next 15 minutes."
+10029,overwhelmed,2.5,0.954,0,pause,tomorrow_morning,You seem slightly overwhelmed. Let's try a short pause tomorrow morning.
+10030,calm,3.0,0.668,0,deep_work,later_today,You might be feeling slightly calm. Consider a deep work session later today.
+10031,focused,3.0,0.938,0,pause,within_15_min,You seem somewhat focused. Let's try a short pause within the next 15 minutes.
+10032,restless,3.2,0.752,0,pause,later_today,You might be feeling somewhat restless. Consider a short pause later today.
+10033,overwhelmed,2.4,0.98,0,pause,tonight,You seem slightly overwhelmed. Let's try a short pause tonight.
+10034,neutral,2.9,0.903,0,light_planning,within_15_min,You seem slightly neutral. Let's try a light planning within the next 15 minutes.
+10035,mixed,2.9,0.297,1,pause,later_today,"I'm not entirely sure, but you might benefit from a short pause later today."
+10036,restless,3.2,0.895,0,pause,later_today,You seem somewhat restless. Let's try a short pause later today.
+10037,overwhelmed,2.8,0.517,1,pause,later_today,"I'm not entirely sure, but you might benefit from a short pause later today."
+10038,focused,2.2,0.877,0,pause,tomorrow_morning,You seem slightly focused. Let's try a short pause tomorrow morning.
+10039,mixed,2.6,0.949,0,pause,later_today,You seem slightly mixed. Let's try a short pause later today.
+10040,mixed,3.3,0.982,0,pause,within_15_min,You seem somewhat mixed. Let's try a short pause within the next 15 minutes.
+10041,overwhelmed,2.7,0.717,0,pause,within_15_min,You might be feeling slightly overwhelmed. Consider a short pause within the next 15 minutes.
+10042,calm,3.8,0.705,0,movement,within_15_min,You might be feeling somewhat calm. Consider a movement activity within the next 15 minutes.
+10043,restless,3.8,0.394,1,pause,later_today,"I'm not entirely sure, but you might benefit from a short pause later today."
+10044,calm,3.4,0.462,1,deep_work,later_today,"I'm not entirely sure, but you might benefit from a deep work session later today."
+10045,restless,2.0,0.933,0,pause,tomorrow_morning,You seem slightly restless. Let's try a short pause tomorrow morning.
+10046,focused,2.1,0.938,0,pause,later_today,You seem slightly focused. Let's try a short pause later today.
+10047,focused,3.6,0.878,0,pause,within_15_min,You seem somewhat focused. Let's try a short pause within the next 15 minutes.
+10048,calm,2.7,0.833,0,movement,later_today,You seem slightly calm. Let's try a movement activity later today.
+10049,restless,2.8,0.945,0,pause,later_today,You seem slightly restless. Let's try a short pause later today.
+10050,restless,3.2,0.969,0,pause,later_today,You seem somewhat restless. Let's try a short pause later today.
+10051,calm,1.7,0.941,0,movement,later_today,You seem slightly calm. Let's try a movement activity later today.
+10052,restless,3.2,0.908,0,pause,within_15_min,You seem somewhat restless. Let's try a short pause within the next 15 minutes.
+10053,calm,3.2,0.98,0,deep_work,within_15_min,You seem somewhat calm. Let's try a deep work session within the next 15 minutes.
+10054,overwhelmed,3.0,0.908,0,pause,later_today,You seem somewhat overwhelmed. Let's try a short pause later today.
+10055,mixed,3.4,0.943,0,pause,within_15_min,You seem somewhat mixed. Let's try a short pause within the next 15 minutes.
+10056,focused,2.7,0.924,0,pause,later_today,You seem slightly focused. Let's try a short pause later today.
+10057,overwhelmed,4.0,0.932,0,pause,later_today,You seem somewhat overwhelmed. Let's try a short pause later today.
+10058,overwhelmed,3.4,0.856,0,pause,within_15_min,You seem somewhat overwhelmed. Let's try a short pause within the next 15 minutes.
+10059,mixed,3.1,0.365,1,pause,within_15_min,"I'm not entirely sure, but you might benefit from a short pause within the next 15 minutes."
+10060,mixed,2.3,0.39,1,pause,tomorrow_morning,"I'm not entirely sure, but you might benefit from a short pause tomorrow morning."
+10061,neutral,3.8,0.916,0,light_planning,later_today,You seem somewhat neutral. Let's try a light planning later today.
+10062,calm,3.3,0.545,1,deep_work,within_15_min,"I'm not entirely sure, but you might benefit from a deep work session within the next 15 minutes."
+10063,mixed,4.3,0.599,1,pause,now,"I'm not entirely sure, but you might benefit from a short pause right now."
+10064,neutral,1.7,0.805,0,light_planning,tomorrow_morning,You seem slightly neutral. Let's try a light planning tomorrow morning.
+10065,neutral,3.2,0.994,0,light_planning,within_15_min,You seem somewhat neutral. Let's try a light planning within the next 15 minutes.
+10066,restless,3.3,0.955,0,pause,later_today,You seem somewhat restless. Let's try a short pause later today.
+10067,restless,4.4,0.94,0,pause,within_15_min,You seem very restless. Let's try a short pause within the next 15 minutes.
+10068,overwhelmed,2.9,0.954,0,pause,within_15_min,You seem slightly overwhelmed. Let's try a short pause within the next 15 minutes.
+10069,neutral,2.6,0.998,0,light_planning,later_today,You seem slightly neutral. Let's try a light planning later today.
+10070,restless,2.7,0.429,1,pause,later_today,"I'm not entirely sure, but you might benefit from a short pause later today."
+10071,mixed,2.8,0.495,1,pause,within_15_min,"I'm not entirely sure, but you might benefit from a short pause within the next 15 minutes."
+10072,overwhelmed,3.0,0.218,1,pause,within_15_min,"I'm not entirely sure, but you might benefit from a short pause within the next 15 minutes."
+10073,overwhelmed,3.1,0.303,1,pause,later_today,"I'm not entirely sure, but you might benefit from a short pause later today."
+10074,mixed,2.7,0.984,0,pause,later_today,You seem slightly mixed. Let's try a short pause later today.
+10075,restless,2.7,0.646,0,pause,later_today,You might be feeling slightly restless. Consider a short pause later today.
+10076,mixed,2.6,0.94,0,pause,within_15_min,You seem slightly mixed. Let's try a short pause within the next 15 minutes.
+10077,neutral,4.2,0.997,0,light_planning,now,You seem very neutral. Let's try a light planning right now.
+10078,restless,4.1,0.901,0,pause,now,You seem very restless. Let's try a short pause right now.
+10079,restless,4.1,0.725,0,pause,now,You might be feeling very restless. Consider a short pause right now.
+10080,calm,3.3,0.314,1,deep_work,within_15_min,"I'm not entirely sure, but you might benefit from a deep work session within the next 15 minutes."
+10081,restless,2.9,0.957,0,pause,later_today,You seem slightly restless. Let's try a short pause later today.
+10082,mixed,2.4,0.339,1,pause,later_today,"I'm not entirely sure, but you might benefit from a short pause later today."
+10083,neutral,3.1,0.906,0,pause,later_today,You seem somewhat neutral. Let's try a short pause later today.
+10084,overwhelmed,2.0,0.977,0,pause,later_today,You seem slightly overwhelmed. Let's try a short pause later today.
+10085,restless,3.2,0.332,1,pause,later_today,"I'm not entirely sure, but you might benefit from a short pause later today."
+10086,neutral,3.2,0.903,0,light_planning,later_today,You seem somewhat neutral. Let's try a light planning later today.
+10087,mixed,2.9,0.985,0,pause,within_15_min,You seem slightly mixed. Let's try a short pause within the next 15 minutes.
+10088,neutral,1.9,0.954,0,light_planning,later_today,You seem slightly neutral. Let's try a light planning later today.
+10089,neutral,2.2,0.904,0,light_planning,later_today,You seem slightly neutral. Let's try a light planning later today.
+10090,mixed,3.7,0.832,0,pause,later_today,You seem somewhat mixed. Let's try a short pause later today.
+10091,neutral,3.3,0.994,0,light_planning,within_15_min,You seem somewhat neutral. Let's try a light planning within the next 15 minutes.
+10092,overwhelmed,3.1,0.864,0,pause,later_today,You seem somewhat overwhelmed. Let's try a short pause later today.
+10093,mixed,3.4,0.458,1,pause,later_today,"I'm not entirely sure, but you might benefit from a short pause later today."
+10094,focused,3.4,0.359,1,pause,within_15_min,"I'm not entirely sure, but you might benefit from a short pause within the next 15 minutes."
+10095,mixed,2.9,0.362,1,pause,within_15_min,"I'm not entirely sure, but you might benefit from a short pause within the next 15 minutes."
+10096,overwhelmed,3.6,0.648,0,pause,within_15_min,You might be feeling somewhat overwhelmed. Consider a short pause within the next 15 minutes.
+10097,restless,2.9,0.622,0,pause,later_today,You might be feeling slightly restless. Consider a short pause later today.
+10098,overwhelmed,2.0,0.929,0,pause,tonight,You seem slightly overwhelmed. Let's try a short pause tonight.
+10099,mixed,2.9,0.98,0,pause,later_today,You seem slightly mixed. Let's try a short pause later today.
+10100,mixed,3.1,0.848,0,pause,within_15_min,You seem somewhat mixed. Let's try a short pause within the next 15 minutes.
+10101,calm,3.7,0.849,0,deep_work,within_15_min,You seem somewhat calm. Let's try a deep work session within the next 15 minutes.
+10102,overwhelmed,2.0,0.946,0,pause,later_today,You seem slightly overwhelmed. Let's try a short pause later today.
+10103,calm,3.6,0.359,1,movement,within_15_min,"I'm not entirely sure, but you might benefit from a movement activity within the next 15 minutes."
+10104,mixed,3.0,0.851,0,pause,later_today,You seem somewhat mixed. Let's try a short pause later today.
+10105,calm,3.4,0.405,1,deep_work,later_today,"I'm not entirely sure, but you might benefit from a deep work session later today."
+10106,neutral,2.9,0.959,0,pause,within_15_min,You seem slightly neutral. Let's try a short pause within the next 15 minutes.
+10107,focused,3.1,0.253,1,pause,later_today,"I'm not entirely sure, but you might benefit from a short pause later today."
+10108,calm,3.3,0.571,1,deep_work,within_15_min,"I'm not entirely sure, but you might benefit from a deep work session within the next 15 minutes."
+10109,neutral,3.2,0.328,1,pause,within_15_min,"I'm not entirely sure, but you might benefit from a short pause within the next 15 minutes."
+10110,calm,3.1,0.58,1,deep_work,within_15_min,"I'm not entirely sure, but you might benefit from a deep work session within the next 15 minutes."
+10111,mixed,3.9,0.758,0,pause,later_today,You might be feeling somewhat mixed. Consider a short pause later today.
+10112,mixed,2.4,0.937,0,pause,tonight,You seem slightly mixed. Let's try a short pause tonight.
+10113,calm,2.8,0.965,0,deep_work,later_today,You seem slightly calm. Let's try a deep work session later today.
+10114,mixed,2.7,0.355,1,pause,later_today,"I'm not entirely sure, but you might benefit from a short pause later today."
+10115,calm,2.8,0.865,0,deep_work,later_today,You seem slightly calm. Let's try a deep work session later today.
+10116,overwhelmed,1.5,0.945,0,pause,later_today,You seem slightly overwhelmed. Let's try a short pause later today.
+10117,mixed,3.9,0.243,1,pause,later_today,"I'm not entirely sure, but you might benefit from a short pause later today."
+10118,focused,3.0,0.956,0,pause,later_today,You seem somewhat focused. Let's try a short pause later today.
+10119,mixed,2.8,0.751,0,pause,within_15_min,You might be feeling slightly mixed. Consider a short pause within the next 15 minutes.
+10120,mixed,5.1,0.389,1,pause,now,"I'm not entirely sure, but you might benefit from a short pause right now."
